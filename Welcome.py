@@ -13,3 +13,7 @@ def introduction_task():
     print(f"The result of adding {num1} and {num2} is: {result}")
 
 introduction_task()
+def update():
+    print("Testing")
+
+update()

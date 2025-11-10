@@ -10,3 +10,7 @@ def read_cars_file():
             print(row)
 # Run the function to read the file
 read_cars_file()
+counter = 0
+for car in read_cars_file():
+    counter += 1
+print(f"There are: {counter} cars")
